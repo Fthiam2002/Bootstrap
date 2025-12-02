@@ -1,0 +1,115 @@
+ /* Définition des couleurs principales */
+        :root {
+            --primary-color: #e0a800; /* Jaune/Or pour le bouton et les icônes */
+            --dark-bg: #1c2130; /* Arrière-plan foncé du footer */
+        }
+
+        
+        /* 1. Section Hero (Header) */
+        
+        .hero-section {
+            
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('placeholder-bar-bg.jpg') no-repeat center center;
+            background-size: cover;
+            height: 100vh; /* Pleine hauteur de l'écran */
+        }
+
+        /* Style du bouton "Réserver une table" */
+        .btn-reserve {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            color: #212529 !important; /* Texte sombre sur le bouton clair */
+            padding: 15px 40px;
+            border-radius: 50px;
+            transition: background-color 0.3s;
+        }
+
+        .btn-reserve:hover {
+            background-color: #c79100;
+            border-color: #c79100;
+        }
+
+        /* 2. Section Features (Chef, Horaires, Emplacement) */
+       
+        .features-section {
+            background-color: white; /* Fond blanc */
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        
+        .feature-icon {
+            color: var(--primary-color);
+            font-size: 3rem; /* Grande taille d'icône */
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 50%;
+            border: 2px solid var(--primary-color);
+            /* Effet de bordure blanche autour du cercle pour le dégager */
+            box-shadow: 0 0 0 10px #f8f9fa; 
+        }
+
+        /* 3. Section Specialties (Cartes Menu) */
+       
+        .specialties-section {
+            background-color: #f8f9fa; /* Fond légèrement gris */
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+        .specialty-card {
+            border: none;
+            border-radius: 0.5rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1) !important; /* Ombre légère */
+        }
+        .specialty-card img {
+            height: 250px;
+            object-fit: cover; /* Assure que l'image couvre bien la zone */
+            border-top-left-radius: 0.5rem;
+            border-top-right-radius: 0.5rem;
+        }
+        .card-body {
+            padding: 1.5rem;
+        }
+
+        /* 4. Footer (Contactez-nous & Horaires) */
+       
+        .footer-section {
+            background-color: var(--dark-bg);
+            color: white;
+            padding-top: 80px;
+            padding-bottom: 80px;
+        }
+        
+        .contact-list li {
+            font-size: 1.1rem;
+        }
+        .contact-list i {
+            color: var(--primary-color); /* Icônes jaunes dans le footer */
+            width: 30px; /* Aligner les éléments de la liste */
+        }
+        
+        /* Icônes de réseaux sociaux */
+        .social-icons a {
+            transition: color 0.3s;
+            font-size: 1.5rem;
+        }
+        .social-icons a:hover {
+            color: var(--primary-color) !important;
+        }
+        
+        /* Liste des heures d'ouverture (lignes séparatrices fines) */
+        .footer-section ul:not(.contact-list) li {
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 8px;
+            padding-top: 8px;
+            font-size: 1.1rem;
+        }
+        .footer-section ul:not(.contact-list) li:last-child {
+            border-bottom: none;
+        }
+
+        /* Ajustements de texte pour l'affichage mobile */
+        @media (max-width: 768px) {
+            .hero-section h1 {
+                font-size: 3rem !important; 
+            }
+        }
